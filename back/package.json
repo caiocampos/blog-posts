@@ -44,7 +44,7 @@
     "@types/jest": "^30.0",
     "@types/node": "^26.6",
     "@types/supertest": "^7.2",
-    "@typescript-eslint/eslint-plugin": "^8.73",
+    "@typescript-eslint/eslint-plugin": "^8.74",
     "@typescript-eslint/parser": "^8.74",
     "eslint": "^10.16",
     "eslint-config-prettier": "^10.1",
