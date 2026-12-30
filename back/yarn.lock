@@ -1311,9 +1311,9 @@
     typescript "~6.0.2"
 
 "@nestjs/common@^11.2":
-  version "11.2.14"
-  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-11.2.14.tgz#f6f579aff96738221acc2c3572c52eceaaf9437f"
-  integrity sha512-bsj9gPWe0nPp4Pdl6wd0BA2WKY29cXQDUCnCyq0x8Rs/9xvlMhwu3wmqkluQxi/0OALmryBx6/zGq723athmPw==
+  version "11.2.15"
+  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-11.2.15.tgz#e5eac5ad46759db01f304fe1c3af52129d6e4eda"
+  integrity sha512-8drNpzOzd91U8fKGXRfbvqMv8KVzQ+MG+pBQhTzkyWUK3NWewbU0RDsLpBDhff6tLxwmirVqvpkzmyN2D1L9NQ==
   dependencies:
     uid "2.0.2"
     file-type "21.3.4"
