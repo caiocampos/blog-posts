@@ -1343,9 +1343,9 @@
     tslib "2.8.1"
 
 "@nestjs/mongoose@^12.0":
-  version "12.0.2"
-  resolved "https://registry.yarnpkg.com/@nestjs/mongoose/-/mongoose-12.0.2.tgz#c2880caa04843ccf27ba74409731a81985db674f"
-  integrity sha512-Hy1WgAwOS2ss+4V/evgeTcIrUcQrRT7rzpHksOu/NdFe3K7ZgXBx8SD+vBPckog1HRb95GGTN0vADtafsyn0vw==
+  version "12.0.3"
+  resolved "https://registry.yarnpkg.com/@nestjs/mongoose/-/mongoose-12.0.3.tgz#4e4b3b56ffd1e36c5cc399f777f11ab92bb6ff31"
+  integrity sha512-LPEAJW5pjrb1cZrfQ9Q+GDL/hYn0k/etdOkpSF3dwU2BmplLvrCWvs8afBEQvDuYkrBbhY4OARf+EEFHbtlWtQ==
 
 "@nestjs/platform-express@^12.0":
   version "12.0.0"
